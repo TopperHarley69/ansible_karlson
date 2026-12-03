@@ -7,7 +7,7 @@
       ansible.windows.win_copy:
         src: /var/lib/software/wazuh-agent-4.14.11-1.msi
         dest: c:\windows\temp
-    - name: InstallEdge
+    - name: Upgrade Wazuh
       win_package:
         path: c:\windows\temp\wazuh-agent-4.14.11-1.msi
         state: present
