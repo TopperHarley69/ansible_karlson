@@ -10,5 +10,5 @@
     - name: Fetch MSI file
       get_url:
         url: https://packages.wazuh.com/4.x/windows/wazuh-agent-4.14.11-1.msi
-        dest: /var/lib/software/Mwazuh-agent-4.14.11-1.msi
+        dest: /var/lib/software/wazuh-agent-4.14.11-1.msi
         mode: "0644"
