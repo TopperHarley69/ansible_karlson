@@ -1,0 +1,14 @@
+---
+- name: Upgrade Wazuh client
+  hosts: deploys
+  gather_facts: no
+  tasks:
+    - name: Copy SW
+      ansible.windows.win_copy:
+        src: /var/lib/software/wazu*.msi
+        dest: c:\temp
+    - name: InstallEdge
+      win_package:
+        path: c:\windows\temp\wazu*.msi
+        state: present
+        arguments: /quiet
