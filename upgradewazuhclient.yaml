@@ -11,5 +11,5 @@
       win_package:
         path: c:\windows\temp\wazuh-agent-4.14.11-1.msi
         state: present
-        arguments: /q WAZUH_MANAGER='192.168.10.48' 
+        arguments: /q WAZUH_MANAGER="192.168.10.48" 
 
